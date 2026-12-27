@@ -1,0 +1,100 @@
+/* Warna Tapak Nusantara. Pasang SETELAH link Bootstrap. */
+
+:root {
+    /* Palet: kalau mau ganti warna, cukup ubah di sini */
+    --tapak-latar: #F3F5F8;
+    /* background halaman */
+    --tapak-kartu: #FFFFFF;
+    /* card dan input */
+    --tapak-teks: #1B2430;
+    /* teks utama */
+    --tapak-teks-redup: #566273;
+    /* teks tambahan */
+    --tapak-garis: #D5DBE3;
+    /* garis tepi */
+    --tapak-merek: #1F3A5F;
+    /* navbar, footer, judul */
+    --tapak-aksi: #C2410C;
+    /* tombol beli */
+    --tapak-aksi-gelap: #9A3412;
+    /* tombol beli saat disentuh mouse */
+
+    /* Pasang palet ke Bootstrap */
+    --bs-body-bg: var(--tapak-latar);
+    --bs-body-color: var(--tapak-teks);
+    --bs-secondary-color: var(--tapak-teks-redup);
+    --bs-border-color: var(--tapak-garis);
+}
+
+/* Card dan input putih, supaya terpisah dari latar */
+.card {
+    --bs-card-bg: var(--tapak-kartu);
+    --bs-card-border-color: var(--tapak-garis);
+}
+
+.form-control,
+.form-select {
+    background-color: var(--tapak-kartu);
+}
+
+/* Warna merek */
+.bg-tapak {
+    background-color: var(--tapak-merek);
+}
+
+.text-tapak {
+    color: var(--tapak-merek);
+}
+
+/* Tombol utama: Tambah ke Keranjang, Checkout */
+.btn-tapak {
+    --bs-btn-bg: var(--tapak-aksi);
+    --bs-btn-border-color: var(--tapak-aksi);
+    --bs-btn-color: #FFFFFF;
+    --bs-btn-hover-bg: var(--tapak-aksi-gelap);
+    --bs-btn-hover-border-color: var(--tapak-aksi-gelap);
+    --bs-btn-hover-color: #FFFFFF;
+    --bs-btn-active-bg: var(--tapak-aksi-gelap);
+    --bs-btn-active-border-color: var(--tapak-aksi-gelap);
+    --bs-btn-active-color: #FFFFFF;
+    --bs-btn-disabled-bg: var(--tapak-aksi);
+    --bs-btn-disabled-border-color: var(--tapak-aksi);
+    --bs-btn-disabled-color: #FFFFFF;
+}
+
+/* Tombol pilihan: ukuran sepatu, filter kategori */
+.btn-pilihan {
+    --bs-btn-bg: var(--tapak-kartu);
+    --bs-btn-border-color: var(--tapak-merek);
+    --bs-btn-color: var(--tapak-merek);
+    --bs-btn-hover-bg: #E3E9F1;
+    --bs-btn-hover-border-color: var(--tapak-merek);
+    --bs-btn-hover-color: var(--tapak-merek);
+    --bs-btn-active-bg: var(--tapak-merek);
+    --bs-btn-active-border-color: var(--tapak-merek);
+    --bs-btn-active-color: #FFFFFF;
+    --bs-btn-disabled-bg: var(--tapak-latar);
+    --bs-btn-disabled-border-color: var(--tapak-garis);
+    --bs-btn-disabled-color: var(--tapak-teks-redup);
+}
+
+/* Ukuran habis: dicoret, bukan hanya pudar */
+.btn-pilihan:disabled {
+    text-decoration: line-through;
+}
+
+.list-group {
+    --bs-list-group-active-bg: var(--tapak-merek);
+    --bs-list-group-active-border-color: var(--tapak-merek);
+}
+
+.accordion {
+    --bs-accordion-bg: var(--tapak-kartu);
+    --bs-accordion-active-bg: var(--tapak-kartu);
+    --bs-accordion-active-color: var(--tapak-merek);
+}
+
+.form-check-input:checked {
+    background-color: var(--tapak-merek);
+    border-color: var(--tapak-merek);
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img"><title>Ilustrasi meja kerja pengrajin sepatu</title>
+<rect width="640" height="420" fill="#E9DFD2"/>
+<rect x="60" y="70" width="520" height="12" rx="3" fill="#8A5A36"/>
+<g><rect x="90" y="34" width="34" height="36" rx="4" fill="#1F3A5F"/><rect x="132" y="24" width="30" height="46" rx="4" fill="#C2410C"/><rect x="170" y="40" width="40" height="30" rx="4" fill="#F3F5F8"/></g>
+<g fill="none" stroke-linecap="round"><path d="M470 82V112" stroke="#566273" stroke-width="4"/><path d="M530 82V112" stroke="#566273" stroke-width="4"/></g>
+<rect x="462" y="112" width="16" height="66" rx="7" fill="#8A5A36"/><path d="M448 178H492V200H448Z" fill="#566273"/>
+<rect x="523" y="112" width="14" height="48" rx="7" fill="#C2410C"/><path d="M526 160H534L530 206Z" fill="#566273"/>
+<rect y="330" width="640" height="90" fill="#8A5A36"/><rect y="330" width="640" height="12" fill="#A9713F"/>
+<g transform="translate(120 92)"><path d="M66 212C60 172 62 138 72 114C77 103 92 102 101 112C114 127 137 126 151 109C157 101 168 101 175 107L240 163C268 179 308 178 334 191C347 198 351 206 349 214Z" fill="#F8F6F1"/>
+<path d="M66 212C60 172 62 138 72 114C77 103 92 102 101 112C104 145 112 180 128 212Z" fill="#C9A27A"/>
+<path d="M272 212C274 194 284 183 298 180C314 182 326 186 334 191C347 198 351 206 349 214Z" fill="#F8F6F1"/>
+<path d="M140 140V204M150 146V204" stroke="#C9A27A" stroke-width="3" stroke-dasharray="6 5"/><path d="M274 208C276 194 286 184 298 181" stroke="#C9A27A" stroke-width="3" fill="none" stroke-dasharray="6 5"/>
+<path d="M151 109C157 101 168 101 175 107L240 163L226 172L148 118Z" fill="#DED6C9"/>
+<path d="M165 127L187 113" stroke="#8A6E50" stroke-width="6" stroke-linecap="round"/>
+<path d="M182 141L204 127" stroke="#8A6E50" stroke-width="6" stroke-linecap="round"/>
+<path d="M199 155L221 141" stroke="#8A6E50" stroke-width="6" stroke-linecap="round"/>
+<path d="M216 169L238 155" stroke="#8A6E50" stroke-width="6" stroke-linecap="round"/>
+<path d="M58 208H354C358 222 354 238 338 238H76C60 238 56 222 58 208Z" fill="#B98455"/><path d="M58 217H356" stroke="#8F6238" stroke-width="3"/></g>
+<g transform="translate(66 268)"><rect width="50" height="62" fill="#C2410C"/><path d="M0 14H50M0 26H50M0 38H50M0 50H50" stroke="#9A3412" stroke-width="3"/><rect x="-6" y="-6" width="62" height="10" rx="3" fill="#5F3C22"/><rect x="-6" y="56" width="62" height="8" rx="3" fill="#5F3C22"/></g>
+<path d="M500 330C500 306 520 300 546 304C574 308 592 314 594 330Z" fill="#D9A877"/><path d="M512 322C530 312 560 312 582 322" stroke="#8A5A36" stroke-width="3" stroke-dasharray="7 6" fill="none"/>
+</svg>

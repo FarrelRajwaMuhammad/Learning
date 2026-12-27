@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img"><title>Ilustrasi sepatu Tapak Gunung</title>
+<rect width="400" height="300" fill="#E5EBE4"/>
+<ellipse cx="205" cy="246" rx="160" ry="9" fill="#1B2430" opacity=".12"/>
+<path d="M70 212C64 160 66 100 74 62C76 54 84 52 92 52H158C168 52 172 58 172 66L178 116C196 142 222 160 250 168C286 174 318 178 336 192C348 200 351 206 349 214Z" fill="#8A5A36"/>
+<path d="M70 212C64 160 66 100 74 62C76 54 84 52 92 52H100C100 110 108 166 126 212Z" fill="#5F3C22"/>
+<path d="M262 212C264 190 276 178 294 176C314 180 328 185 336 192C348 200 351 206 349 214Z" fill="#5F3C22"/>
+<rect x="68" y="44" width="110" height="20" rx="10" fill="#3F4A3C"/>
+<path d="M150 66H172L178 116C196 142 222 160 246 167L230 178C198 166 168 142 156 116Z" fill="#3F4A3C"/>
+<path d="M148 82L176 78" stroke="#F59E6C" stroke-width="6" stroke-linecap="round"/>
+<path d="M151 102L179 97" stroke="#F59E6C" stroke-width="6" stroke-linecap="round"/>
+<path d="M160 124L188 113" stroke="#F59E6C" stroke-width="6" stroke-linecap="round"/>
+<path d="M176 144L203 131" stroke="#F59E6C" stroke-width="6" stroke-linecap="round"/>
+<path d="M197 160L222 146" stroke="#F59E6C" stroke-width="6" stroke-linecap="round"/>
+<path d="M54 208H354C360 218 358 228 352 230V242H326V232H306V242H278V232H258V242H230V232H210V242H182V232H162V242H134V232H114V242H60C52 236 52 220 54 208Z" fill="#2B2F33"/>
+</svg>

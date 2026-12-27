@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img"><title>Ilustrasi sepatu Tapak Lari</title>
+<rect width="400" height="300" fill="#E3EAF3"/>
+<ellipse cx="205" cy="246" rx="160" ry="9" fill="#1B2430" opacity=".12"/>
+<path d="M66 212C60 172 62 138 72 114C77 103 92 102 101 112C114 127 137 126 151 109C157 101 168 101 175 107L240 163C268 179 308 178 334 191C347 198 351 206 349 214Z" fill="#2F6FA8"/>
+<path d="M66 212C60 172 62 138 72 114C77 103 92 102 101 112C104 145 112 180 128 212Z" fill="#1F3A5F"/>
+<path d="M272 212C274 194 284 183 298 180C314 182 326 186 334 191C347 198 351 206 349 214Z" fill="#245987"/>
+<path d="M134 206C160 192 190 178 216 176M150 210C176 199 202 190 236 188" stroke="#F59E6C" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M151 109C157 101 168 101 175 107L240 163L226 172L148 118Z" fill="#1F3A5F"/>
+<path d="M165 127L187 113" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+<path d="M182 141L204 127" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+<path d="M199 155L221 141" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+<path d="M216 169L238 155" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+<path d="M52 208C48 230 60 242 82 242H318C344 242 362 230 360 214C356 206 346 208 336 209C240 214 150 212 52 208Z" fill="#FFFFFF"/><path d="M64 234C70 240 76 242 82 242H318C332 242 344 238 352 231C250 234 150 234 64 234Z" fill="#C2410C"/>
+</svg>

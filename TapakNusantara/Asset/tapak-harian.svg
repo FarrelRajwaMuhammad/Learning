@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img"><title>Ilustrasi sepatu Tapak Harian</title>
+<rect width="400" height="300" fill="#EFEAE3"/>
+<ellipse cx="205" cy="246" rx="160" ry="9" fill="#1B2430" opacity=".12"/>
+<path d="M66 212C60 172 62 138 72 114C77 103 92 102 101 112C114 127 137 126 151 109C157 101 168 101 175 107L240 163C268 179 308 178 334 191C347 198 351 206 349 214Z" fill="#F8F6F1"/>
+<path d="M66 212C60 172 62 138 72 114C77 103 92 102 101 112C104 145 112 180 128 212Z" fill="#C9A27A"/>
+<path d="M272 212C274 194 284 183 298 180C314 182 326 186 334 191C347 198 351 206 349 214Z" fill="#F8F6F1"/>
+<path d="M140 140V204M150 146V204" stroke="#C9A27A" stroke-width="3" stroke-dasharray="6 5"/><path d="M274 208C276 194 286 184 298 181" stroke="#C9A27A" stroke-width="3" fill="none" stroke-dasharray="6 5"/>
+<path d="M151 109C157 101 168 101 175 107L240 163L226 172L148 118Z" fill="#DED6C9"/>
+<path d="M165 127L187 113" stroke="#8A6E50" stroke-width="6" stroke-linecap="round"/>
+<path d="M182 141L204 127" stroke="#8A6E50" stroke-width="6" stroke-linecap="round"/>
+<path d="M199 155L221 141" stroke="#8A6E50" stroke-width="6" stroke-linecap="round"/>
+<path d="M216 169L238 155" stroke="#8A6E50" stroke-width="6" stroke-linecap="round"/>
+<path d="M58 208H354C358 222 354 238 338 238H76C60 238 56 222 58 208Z" fill="#B98455"/><path d="M58 217H356" stroke="#8F6238" stroke-width="3"/>
+</svg>

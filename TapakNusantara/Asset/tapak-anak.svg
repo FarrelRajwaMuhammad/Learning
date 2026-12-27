@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img"><title>Ilustrasi sepatu Tapak Anak</title>
+<rect width="400" height="300" fill="#FBEFD9"/>
+<ellipse cx="205" cy="246" rx="160" ry="9" fill="#1B2430" opacity=".12"/>
+<g transform="translate(42 48) scale(.8)"><path d="M66 212C60 172 62 138 72 114C77 103 92 102 101 112C114 127 137 126 151 109C157 101 168 101 175 107L240 163C268 179 308 178 334 191C347 198 351 206 349 214Z" fill="#E8A33D"/>
+<path d="M66 212C60 172 62 138 72 114C77 103 92 102 101 112C104 145 112 180 128 212Z" fill="#1F3A5F"/>
+<path d="M272 212C274 194 284 183 298 180C314 182 326 186 334 191C347 198 351 206 349 214Z" fill="#FFFFFF"/>
+
+<path d="M151 109C157 101 168 101 175 107L240 163L226 172L148 118Z" fill="#1F3A5F"/>
+<path d="M54 208H356C362 224 356 244 336 244H76C56 244 50 224 54 208Z" fill="#FFFFFF"/><path d="M56 226H357" stroke="#1F3A5F" stroke-width="7"/>
+<path d="M138 140L186 100L204 116L156 160Z" fill="#C2410C"/><path d="M172 170L220 130L238 147L190 188Z" fill="#C2410C"/></g>
+</svg>
